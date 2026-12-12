@@ -48,7 +48,7 @@
     "firebase-admin": "^13.5.0",
     "http-status": "^1.7.4",
     "jsonwebtoken": "^9.0.2",
-    "mongodb": "^6.8.0",
+    "mongodb": "^7.9.0",
     "multer": "^1.4.5-lts.1",
     "multer-storage-cloudinary": "^4.0.0",
     "node-cron": "^3.0.3",
